@@ -1,0 +1,8 @@
+ultralytics>=8.3
+opencv-python-headless
+numpy
+Pillow
+PyYAML
+pandas
+matplotlib
+python-docx
