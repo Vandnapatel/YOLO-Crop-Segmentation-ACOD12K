@@ -1,0 +1,12 @@
+YOLO11n-seg ACOD-12K Test Evaluation
+===================================
+Images evaluated: 1492
+Images without matching masks: 0
+Mean pixel IoU: 0.6551
+Mean Dice: 0.7776
+Mean pixel precision: 0.7747
+Mean pixel recall: 0.8019
+
+Note: These are pixel-level binary segmentation metrics.
+They are not Ultralytics instance-segmentation mAP metrics.
+Predicted instance masks are combined into one foreground mask.
